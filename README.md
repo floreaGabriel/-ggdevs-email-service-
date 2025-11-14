@@ -1,6 +1,6 @@
 # GGDevs Email Service
 
-Production-ready SMTP email service in Go for Kubernetes.
+Production-ready SMTP email service in Go for Kubernetes.Implemented an email smtp service
 
 ## Quick Start
 
